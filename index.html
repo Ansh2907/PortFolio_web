@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ansh Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Verdana, sans-serif; 
+            font-size: 18px;
+            background-color: #f0f0f0;
+        }
+
+        .header_section {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 20px;}
+
+        .nav_section {
+            background-color: black;
+            text-align: center;
+            padding: 10px;}
+
+        .nav_section a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;}
+
+        .main_section {
+            width: 90%;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 15px;
+            background-color: white;}
+
+        .project_container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;}
+
+        .project_box {
+            flex: 1 1 200px;
+            padding: 10px;
+            background-color: #e0e0e0;}
+
+        input, textarea {
+            width: 100%;
+            margin-top: 5px;
+            padding: 5px;
+            font-size: 16px;}
+
+        button {
+            margin-top: 10px;
+            padding: 6px;
+            background-color: blue;
+            color: white;
+            border: none;}
+
+        .footer_section {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;}
+
+	      .footer_section a {
+	         color: green;
+	         text-decoration:none;}
+
+	      .footer_section a:hover{
+	         color:darkgreen;}  
+
+        @media (max-width: 600px) {
+            .project_container {
+                flex-direction: column;}}
+
+    </style>
+</head>
+
+<body>
+
+    <div class="header_section">
+        <h1>Ansh Vashist</h1>
+        <p>Computer Science Student|| Explorer</p>
+    </div>
+
+    <div class="nav_section">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="main_section" id="home">
+        <h2>My Hobby - Travel</h2>
+        <p>
+            My hobby is travelling and building small connections with people in the whole world.
+            It improves my understanding of world and people.
+        </p>
+
+        <ol>
+            <li>Improves logical thinking</li>
+            <li>Builds personality</li>
+            <li>Increases global knowledge</li>
+        </ol>
+    </div>
+
+    <div class="main_section" id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science student learning HTML and CSS.
+            This is my first basic portfolio project.
+        </p>
+    </div>
+
+    <div class="main_section" id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project_container">
+
+            <div class="project_box">
+                <h3>Project 1</h3>
+                <p>Simple machine learning project.</p>
+		<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wqi8KVkAAAAJ&authuser=1&citation_for_view=Wqi8KVkAAAAJ:9yKSN-GCB0IC">View Project</a>
+            </div>
+
+            <div class="project_box">
+                <h3>Project 2</h3>
+                <p>Basic prediction model.</p>
+		<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Wqi8KVkAAAAJ&authuser=1&citation_for_view=Wqi8KVkAAAAJ:9yKSN-GCB0IC">View Project</a>
+            </div>
+
+            <div class="project_box">
+                <h3>Project 3</h3>
+                <p>System configuration project.</p>
+		<a href="#">View Project</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="main_section" id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Message:</label>
+	    <textarea rows="4" required></textarea>
+	    <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <div class="footer_section">
+        <p>Connect with me:</p>
+	<a href="https://www.linkedin.com/in/anshvst">LinkedIn</a>
+        <a href="https://github.com/Ansh2907">GitHub</a>
+    </div>
+
+</body>
+</html>
